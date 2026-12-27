@@ -7,6 +7,3 @@ out/
 Thumbs.db
 .vscode/
 .idea/
-
-# Held back pending confirmation (contains a possibly real phone number)
-data/details.txt
