@@ -1,0 +1,12 @@
+# Compiled output
+out/
+*.class
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Held back pending confirmation (contains a possibly real phone number)
+data/details.txt
